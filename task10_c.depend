@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1764510814 source:/home/mostafa/Desktop/C++/task9_c/main.cpp
+	"list.h"
+
+1764510662 source:/home/mostafa/Desktop/C++/task9_c/list.cpp
+	<iostream>
+	"list.h"
+
+1764510555 /home/mostafa/Desktop/C++/task9_c/list.h
+	<iostream>
+
+1764510814 source:/home/mostafa/Desktop/C++/task10_c/main.cpp
+	"list.h"
+
+1764510555 /home/mostafa/Desktop/C++/task10_c/list.h
+	<iostream>
+
